@@ -1,1 +1,2 @@
 # Temirci-A-
+build apk
